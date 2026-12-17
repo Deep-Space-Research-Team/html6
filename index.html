@@ -27,7 +27,7 @@
     <section class="demo-card" aria-labelledby="demo-title">
       <div class="card-heading">
         <div><span class="section-label">LIVE PLAYGROUND</span><h2 id="demo-title">Python Text Transformer</h2></div>
-        <span class="python-badge">.psc</span>
+        <span class="python-badge">script.psc</span>
       </div>
 
       <label for="user-input">Enter your message</label>
@@ -48,7 +48,7 @@
       <h2>Learn by changing the code</h2>
       <ol>
         <li>Type a message in the input.</li>
-        <li>Open <code>app.psc</code> and find <code>message.upper()</code>.</li>
+        <li>Open <code>script.psc</code> and find <code>message.upper()</code>.</li>
         <li>Replace it with <code>message[::-1]</code> to reverse the text.</li>
         <li>Save, reload the page, and try again.</li>
       </ol>
@@ -58,6 +58,7 @@
     <footer><span>HTML6 Experimental Framework</span><span>HTML · CSS · Python · WebAssembly</span></footer>
   </main>
 
-  <script type="text/psc" src="./app.psc"></script>
+  <!-- HTML6 discovers and executes external Python files using type="text/psc". -->
+  <script type="text/psc" src="./script.psc"></script>
 </body>
 </html>

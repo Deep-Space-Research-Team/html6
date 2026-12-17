@@ -19,13 +19,15 @@ def on_transform_click(event=None):
         return
 
     output.textContent = message.upper()
-    engine_status.textContent = "HTML6 ready · Python processed your message successfully."
+    engine_status.textContent = (
+        "HTML6 ready · script.psc processed your message successfully."
+    )
 
 
-# Keep a reference to the proxy so JavaScript can call the Python function.
+# Keep the proxy alive for as long as this page is active.
 _transform_callback = create_proxy(on_transform_click)
 transform_button.addEventListener("click", _transform_callback)
 
 transform_button.disabled = False
 output.textContent = "Your transformed message will appear here."
-engine_status.textContent = "HTML6 ready · Python application loaded."
+engine_status.textContent = "HTML6 ready · script.psc loaded successfully."
